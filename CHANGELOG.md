@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [6.4.0](https://github.com/hieplam/memo/compare/astro-paper-v6-v6.3.0...astro-paper-v6-v6.4.0) (2026-12-30)
+
+
+### Features
+
+* **pages:** add a privacy policy page ([#45](https://github.com/hieplam/memo/issues/45)) ([c797c14](https://github.com/hieplam/memo/commit/c797c1472677a8f28db6f0a0c6a1dc22fc5b9a5a))
+* **posts:** add bilingual "Why Claude Code turned off its to-do list" ([#47](https://github.com/hieplam/memo/issues/47)) ([f942f17](https://github.com/hieplam/memo/commit/f942f17d3622b0b71f2817651cb2d5d72d2d1642))
+
 ## [6.3.0](https://github.com/hieplam/memo/compare/astro-paper-v6-v6.2.0...astro-paper-v6-v6.3.0) (2026-11-23)
 
 
